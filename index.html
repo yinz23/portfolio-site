@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yin Minn | Junior Front-End Developer</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+
+    <!-- navbar -->
+    <nav class="navbar">
+      <div class="logo">Yin</div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+      </button>
+    </nav>
+
+    <!-- hero -->
+    <section id="about" class="hero">
+      <h1>Hi, I'm <span class="highlight">Yin Minn</span> 👋</h1>
+      <p>A junior front-end developer based in Singapore, building clean and user-friendly web experiences.</p>
+      <a href="#projects" class="btn">View My Work</a>
+    </section>
+
+    <!-- projects -->
+    <section id="projects" class="projects">
+      <h2>Projects</h2>
+      <div class="project-grid">
+
+        <div class="project-card">
+          <h3>SpendSmart SG</h3>
+          <p>A full-stack expense tracker for Singapore spending habits. Built with React, Node.js, and MongoDB.</p>
+          <div class="project-links">
+            <a href="#">Live Demo</a>
+            <a href="#">GitHub</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <h3>SG Weather Dashboard</h3>
+          <p>Live Singapore weather using the NEA API. Shows 5-day forecast, UV index, and rain warnings.</p>
+          <div class="project-links">
+            <a href="#">Live Demo</a>
+            <a href="#">GitHub</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <h3>Portfolio Website</h3>
+          <p>This site! Built with HTML, CSS, and vanilla JavaScript. Deployed on Vercel.</p>
+          <div class="project-links">
+            <a href="#">GitHub</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- contact -->
+    <section id="contact" class="contact">
+      <h2>Get In Touch</h2>
+      <p>I'm currently looking for junior developer roles in Singapore. Feel free to reach out!</p>
+      <!-- shortcut to turn link into email launcher instead of webpage link -->
+      <a href="mailto:your@email.com" class="btn">Email Me</a>
+    </section>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
